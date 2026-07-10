@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TAP Academy Courses - Enroll in visual coding classes for Full Stack Java, Python, DSA, and Data Science.">
+    <title>Our Courses | TAP Academy Clone</title>
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+
+    <!-- Ambient Moving Glow Blobs -->
+    <div class="bg-glow-container">
+        <div class="glow-blob glow-blob-1"></div>
+        <div class="glow-blob glow-blob-2"></div>
+        <div class="glow-blob glow-blob-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/tapacademy_logo.jpg" alt="TAP Academy Logo">
+            <span class="logo-text">TAP Academy</span>
+        </a>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html" class="active">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-icons">
+            <a href="contact.html" class="btn-primary" style="padding: 10px 22px; font-size: 0.9rem;">Join Free Demo</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Floating Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">▲</button>
+
+    <!-- Courses Main Page Section -->
+    <main style="padding: 140px 8% 80px;">
+        <div style="text-align: center; margin-bottom: 60px;">
+            <span class="section-tagline">Acquire Coding Skills</span>
+            <h1 class="section-title" style="margin-top: 10px;">Our Educational Courses</h1>
+            <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">Choose from our curated syllabus list designed to bridge coding skill shortages and ensure high-paying developer placements.</p>
+        </div>
+
+        <div class="courses-grid" style="grid-template-columns: repeat(2, 1fr); gap: 40px;">
+            <!-- Course 1 -->
+            <div class="course-card reveal reveal-up">
+                <div class="course-img-holder">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=480&auto=format&fit=crop" alt="Java Stack Development">
+                </div>
+                <div class="course-info" style="padding: 40px;">
+                    <span class="course-tag">Full Stack</span>
+                    <h3 class="course-title" style="font-size: 1.6rem; margin-bottom: 15px;">Full Stack Java Developer Course</h3>
+                    <p class="course-desc" style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 24px;">Our Java Full Stack course transforms you into an expert enterprise developer. You will build highly responsive frontends and link them with robust, scalable Spring Boot backends, managing database persistence via Hibernate ORM.</p>
+                    
+                    <h4 style="font-size: 1.05rem; margin-bottom: 12px; color: var(--secondary);">Syllabus Breakdown:</h4>
+                    <ul style="list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 30px;">
+                        <li>✔ Core & Advanced Java</li>
+                        <li>✔ Spring Boot & JPA</li>
+                        <li>✔ SQL Database design</li>
+                        <li>✔ React & JavaScript</li>
+                        <li>✔ Git, AWS & Deployments</li>
+                        <li>✔ 10+ Real-World Projects</li>
+                    </ul>
+
+                    <div class="course-stats" style="border-top: 1px solid var(--border-color); padding-top: 20px;">
+                        <span>⏱ Duration: 5 Months</span>
+                        <button class="btn-primary" style="padding: 8px 16px; font-size: 0.8rem;" onclick="showToast('Java Stack Selected!', 'success')">Enroll Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="course-card reveal reveal-up delay-100">
+                <div class="course-img-holder">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=480&auto=format&fit=crop" alt="Python Stack Development">
+                </div>
+                <div class="course-info" style="padding: 40px;">
+                    <span class="course-tag">Full Stack</span>
+                    <h3 class="course-title" style="font-size: 1.6rem; margin-bottom: 15px;">Full Stack Python Developer Course</h3>
+                    <p class="course-desc" style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 24px;">Learn Python, the most versatile programming language. You will start with python scripting paradigms, shift to writing backend server logic using Django, integrate Rest APIs, and connect frontend layouts.</p>
+                    
+                    <h4 style="font-size: 1.05rem; margin-bottom: 12px; color: var(--secondary);">Syllabus Breakdown:</h4>
+                    <ul style="list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 30px;">
+                        <li>✔ Python Foundations</li>
+                        <li>✔ Django & Flask Frameworks</li>
+                        <li>✔ REST API development</li>
+                        <li>✔ React & Bootstrap CSS</li>
+                        <li>✔ SQL & NoSQL Engines</li>
+                        <li>✔ Cloud deployment sandboxes</li>
+                    </ul>
+
+                    <div class="course-stats" style="border-top: 1px solid var(--border-color); padding-top: 20px;">
+                        <span>⏱ Duration: 5 Months</span>
+                        <button class="btn-primary" style="padding: 8px 16px; font-size: 0.8rem;" onclick="showToast('Python Stack Selected!', 'success')">Enroll Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="course-card reveal reveal-up">
+                <div class="course-img-holder">
+                    <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?q=80&w=480&auto=format&fit=crop" alt="Data Structures & Algorithms">
+                </div>
+                <div class="course-info" style="padding: 40px;">
+                    <span class="course-tag">Algorithms</span>
+                    <h3 class="course-title" style="font-size: 1.6rem; margin-bottom: 15px;">Data Structures & Algorithms</h3>
+                    <p class="course-desc" style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 24px;">DSA is the core test for hiring in product-based IT firms. We break down complex dynamic arrays, trees, heaps, search patterns, sorting algorithms, and complexity constraints into simple visual animations.</p>
+                    
+                    <h4 style="font-size: 1.05rem; margin-bottom: 12px; color: var(--secondary);">Syllabus Breakdown:</h4>
+                    <ul style="list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 30px;">
+                        <li>✔ Time & Space Complexity</li>
+                        <li>✔ Linked Lists & Stacks</li>
+                        <li>✔ Trees, Graphs & Recursion</li>
+                        <li>✔ Dynamic Programming</li>
+                        <li>✔ Mock Coding Tests</li>
+                        <li>✔ Crack Interview Sheets</li>
+                    </ul>
+
+                    <div class="course-stats" style="border-top: 1px solid var(--border-color); padding-top: 20px;">
+                        <span>⏱ Duration: 3 Months</span>
+                        <button class="btn-primary" style="padding: 8px 16px; font-size: 0.8rem;" onclick="showToast('DSA Course Selected!', 'success')">Enroll Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 4 -->
+            <div class="course-card reveal reveal-up delay-100">
+                <div class="course-img-holder">
+                    <img src="https://images.unsplash.com/photo-1527471155125-96353d2042db?q=80&w=480&auto=format&fit=crop" alt="Data Science & ML">
+                </div>
+                <div class="course-info" style="padding: 40px;">
+                    <span class="course-tag">Data Science</span>
+                    <h3 class="course-title" style="font-size: 1.6rem; margin-bottom: 15px;">Data Science & Machine Learning</h3>
+                    <p class="course-desc" style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 24px;">Transform datasets into actionable industrial forecasts. You will learn probability statistics, data manipulation in Python, training ML classification algorithms, and visualizing charts.</p>
+                    
+                    <h4 style="font-size: 1.05rem; margin-bottom: 12px; color: var(--secondary);">Syllabus Breakdown:</h4>
+                    <ul style="list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 30px;">
+                        <li>✔ Python NumPy & Pandas</li>
+                        <li>✔ Data Visualisation Matplotlib</li>
+                        <li>✔ Stats & Probability Math</li>
+                        <li>✔ Supervised/Unsupervised ML</li>
+                        <li>✔ Neural Networks overview</li>
+                        <li>✔ Real business forecasting</li>
+                    </ul>
+
+                    <div class="course-stats" style="border-top: 1px solid var(--border-color); padding-top: 20px;">
+                        <span>⏱ Duration: 6 Months</span>
+                        <button class="btn-primary" style="padding: 8px 16px; font-size: 0.8rem;" onclick="showToast('Data Science Course Selected!', 'success')">Enroll Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo" style="margin-bottom: 20px;">
+                    <img src="images/tapacademy_logo.jpg" alt="TAP Academy Logo" style="height: 38px; width: 38px;">
+                    <span class="logo-text" style="font-size: 1.25rem;">TAP Academy</span>
+                </a>
+                <p>Empowering engineering graduates with visual training models and job interview guarantees.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn">𝕏</a>
+                    <a href="#" class="social-btn">📸</a>
+                    <a href="#" class="social-btn">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Nav</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Portal</a></li>
+                    <li><a href="courses.html">Our Courses</a></li>
+                    <li><a href="contact.html">Support Desk</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Our Tracks</h3>
+                <ul class="footer-links">
+                    <li><a href="courses.html">Full Stack Java</a></li>
+                    <li><a href="courses.html">Full Stack Python</a></li>
+                    <li><a href="courses.html">DSA foundations</a></li>
+                    <li><a href="courses.html">Corporate Training</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Reach Academy</h3>
+                <ul class="footer-links">
+                    <li>📍 101 Innovation St, IT Corridor</li>
+                    <li>📞 +91 80 4918 2011</li>
+                    <li>✉️ info@tapacademy.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 TAP Academy Clone. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Training</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/animation.js"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact TAP Academy - Support helpdesks, physical campuses address, and candidate inquiry form.">
+    <title>Contact Us | TAP Academy Clone</title>
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+
+    <!-- Ambient Moving Glow Blobs -->
+    <div class="bg-glow-container">
+        <div class="glow-blob glow-blob-1"></div>
+        <div class="glow-blob glow-blob-2"></div>
+        <div class="glow-blob glow-blob-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/tapacademy_logo.jpg" alt="TAP Academy Logo">
+            <span class="logo-text">TAP Academy</span>
+        </a>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-icons">
+            <a href="contact.html" class="btn-primary" style="padding: 10px 22px; font-size: 0.9rem;">Join Free Demo</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Floating Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">▲</button>
+
+    <!-- Contact Support Main page section -->
+    <main style="padding: 140px 8% 80px;">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <span class="section-tagline">Start Your Career</span>
+            <h1 class="section-title" style="margin-top: 10px;">Contact Our Admissions</h1>
+            <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">Have questions regarding fee structures, visual demo bookings, or placement stats? Drop our admissions desk a line and we'll reply in minutes.</p>
+        </div>
+
+        <div class="contact-section-wrapper">
+            <!-- Left Info -->
+            <div class="contact-card-info reveal reveal-left">
+                <div class="contact-detail">
+                    <div class="contact-icon-box">📍</div>
+                    <div>
+                        <h4>Central IT Campus</h4>
+                        <p>101 Innovation St, IT Corridor, Bangalore</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <div class="contact-icon-box">📞</div>
+                    <div>
+                        <h4>Admissions Hotline</h4>
+                        <p>+91 80 4918 2011</p>
+                        <span style="font-size: 0.75rem; color: var(--text-muted);">Mon-Sat: 9 AM - 7 PM IST</span>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <div class="contact-icon-box">✉️</div>
+                    <div>
+                        <h4>Enrollment Support</h4>
+                        <p>admissions@tapacademy.com</p>
+                    </div>
+                </div>
+
+                <!-- Futuristic Map Mockup -->
+                <div class="map-mockup">
+                    <div class="map-grid"></div>
+                    <div class="map-pulse"></div>
+                    <div class="map-details">
+                        <h5>TAP Academy Dispatch</h5>
+                        <p>Coordinates: 12.9716° N, 77.5946° E</p>
+                        <span class="map-status">● Live Connection Active</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Form -->
+            <div class="contact-form-card reveal reveal-right delay-200">
+                <form class="contact-form" id="enrollment-inquiry-form" onsubmit="handleInquirySubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Candidate Full Name</label>
+                        <input type="text" id="name" required placeholder="e.g. Rahul Sharma">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required placeholder="e.g. rahul@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" required placeholder="e.g. +91 99887 76655">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="course">Preferred Coding Track</label>
+                        <select id="course" required style="background: rgba(5, 6, 8, 0.6); border: 1px solid var(--border-color); padding: 14px 18px; border-radius: var(--border-radius-sm); color: var(--text-primary); font-size: 0.95rem; outline: none; transition: var(--transition-smooth);">
+                            <option value="" disabled selected>Select a Course</option>
+                            <option value="java">Full Stack Java Developer</option>
+                            <option value="python">Full Stack Python Developer</option>
+                            <option value="dsa">DSA & Problem Solving</option>
+                            <option value="data-science">Data Science & ML</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="msg">Message / Query</label>
+                        <textarea id="msg" rows="4" required placeholder="Type your query here..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary" style="justify-content: center; width: 100%;">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo" style="margin-bottom: 20px;">
+                    <img src="images/tapacademy_logo.jpg" alt="TAP Academy Logo" style="height: 38px; width: 38px;">
+                    <span class="logo-text" style="font-size: 1.25rem;">TAP Academy</span>
+                </a>
+                <p>Empowering engineering graduates with visual training models and job interview guarantees.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn">𝕏</a>
+                    <a href="#" class="social-btn">📸</a>
+                    <a href="#" class="social-btn">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Nav</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Portal</a></li>
+                    <li><a href="courses.html">Our Courses</a></li>
+                    <li><a href="contact.html">Support Desk</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Our Tracks</h3>
+                <ul class="footer-links">
+                    <li><a href="courses.html">Full Stack Java</a></li>
+                    <li><a href="courses.html">Full Stack Python</a></li>
+                    <li><a href="courses.html">DSA foundations</a></li>
+                    <li><a href="courses.html">Corporate Training</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Reach Academy</h3>
+                <ul class="footer-links">
+                    <li>📍 101 Innovation St, IT Corridor</li>
+                    <li>📞 +91 80 4918 2011</li>
+                    <li>✉️ info@tapacademy.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 TAP Academy Clone. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Training</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/animation.js"></script>
+    <script>
+        function handleInquirySubmit(e) {
+            e.preventDefault();
+            if (window.showToast) {
+                window.showToast('Help ticket submitted successfully! Admissions Desk will call you.', 'success');
+                document.getElementById('enrollment-inquiry-form').reset();
+            } else {
+                alert('Inquiry submitted successfully!');
+                document.getElementById('enrollment-inquiry-form').reset();
+            }
+        }
+    </script>
+</body>
+</html>

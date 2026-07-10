@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TAP Academy Clone - Modern IT Training and Placement platform. Recreating the visual coding learning interface.">
+    <title>TAP Academy | 3D Visual Coding & Placement Training</title>
+    <!-- CSS Links -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+
+    <!-- Ambient Moving Glow Blobs -->
+    <div class="bg-glow-container">
+        <div class="glow-blob glow-blob-1"></div>
+        <div class="glow-blob glow-blob-2"></div>
+        <div class="glow-blob glow-blob-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/tapacademy_logo.jpg" alt="TAP Academy Logo">
+            <span class="logo-text">TAP Academy</span>
+        </a>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-icons">
+            <a href="contact.html" class="btn-primary" style="padding: 10px 22px; font-size: 0.9rem;">Join Free Demo</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Floating Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">▲</button>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-content reveal reveal-left">
+            <span class="section-tagline">Visual IT Training Platform</span>
+            <h1 class="hero-title">Learn Coding with <span>3D Visuals</span></h1>
+            <p class="hero-desc">TAP Academy is one of India's leading IT training centers. We make programming concepts easy to digest using augmented-style 3D models and ensure placement readiness with 500+ hiring partners.</p>
+            <div class="hero-buttons">
+                <a href="courses.html" class="btn-primary">Explore Coding Courses</a>
+                <a href="about.html" class="btn-outline">Learn About Us</a>
+            </div>
+        </div>
+        <div class="hero-image reveal reveal-right delay-200">
+            <div class="hero-img-wrapper">
+                <img src="images/tapacademy_hero.jpg" alt="TAP Academy Interactive Coder Training">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section Preview -->
+    <section class="about-section" id="about">
+        <div class="about-concept-grid">
+            <div class="reveal reveal-left">
+                <span class="section-tagline">Why TAP Academy?</span>
+                <h2 class="section-title">The Power of Visual Coding</h2>
+                <p>We believe learning by reading code slides is outdated. Coding is spatial, structured, and logical. By using custom 3D animations, we demonstrate exactly how variables travel in memory heaps, how pointers hook nodes in Linked Lists, and how recursions stack up.</p>
+                
+                <div class="about-features">
+                    <div class="about-item">
+                        <div class="about-icon">📐</div>
+                        <div>
+                            <h4>Augmented Concept Visuals</h4>
+                            <p>Watch data structures and algos render dynamically in visual space.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-item">
+                        <div class="about-icon">💼</div>
+                        <div>
+                            <h4>Placement Assistance Desk</h4>
+                            <p>Interviews scheduled until you land your dream developer job.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reveal reveal-right delay-200" style="text-align: center;">
+                <div class="hero-img-wrapper" style="max-width: 460px; aspect-ratio: 4/3; margin: 0 auto;">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=480&auto=format&fit=crop" alt="Augmented Classroom Study">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section Preview -->
+    <section class="courses-section" id="courses">
+        <div class="section-header-centered">
+            <span class="section-tagline">Job-Ready Tracks</span>
+            <h2 class="section-title">Our Featured Courses</h2>
+            <p class="section-desc">Acquire high-demand software engineering skills with mentorship and hands-on coding sandboxes.</p>
+        </div>
+
+        <div class="courses-grid">
+            <!-- Course 1 -->
+            <div class="course-card reveal reveal-up">
+                <div class="course-img-holder">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=350&auto=format&fit=crop" alt="Java Stack Development">
+                </div>
+                <div class="course-info">
+                    <span class="course-tag">Full Stack</span>
+                    <h3 class="course-title">Full Stack Java Developer</h3>
+                    <p class="course-desc">Master Core Java, Advanced Java, Spring Boot, Hibernate, SQL, HTML, CSS, JavaScript, and React to build scalable web applications.</p>
+                    <div class="course-stats">
+                        <span>⏱ 5 Months</span>
+                        <span style="color: var(--secondary);">Placement Guarantee</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Course 2 -->
+            <div class="course-card reveal reveal-up delay-100">
+                <div class="course-img-holder">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=350&auto=format&fit=crop" alt="Python Stack Development">
+                </div>
+                <div class="course-info">
+                    <span class="course-tag">Full Stack</span>
+                    <h3 class="course-title">Full Stack Python Developer</h3>
+                    <p class="course-desc">Master Python Programming, Django framework, REST APIs, SQL, Frontend stack, and Cloud Deployment tools in this comprehensive career track.</p>
+                    <div class="course-stats">
+                        <span>⏱ 5 Months</span>
+                        <span style="color: var(--secondary);">Placement Guarantee</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="course-card reveal reveal-up delay-200">
+                <div class="course-img-holder">
+                    <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?q=80&w=350&auto=format&fit=crop" alt="Data Structures & Algorithms">
+                </div>
+                <div class="course-info">
+                    <span class="course-tag">Algorithms</span>
+                    <h3 class="course-title">DSA & Problem Solving</h3>
+                    <p class="course-desc">Build strong algorithmic foundations, crack complex problem-solving patterns, and prepare for product-based company screening tests.</p>
+                    <div class="course-stats">
+                        <span>⏱ 3 Months</span>
+                        <span style="color: var(--primary);">Advanced Mentoring</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <a href="courses.html" class="btn-primary">View All Coding Courses &rarr;</a>
+        </div>
+    </section>
+
+    <!-- Placement Highlights Section -->
+    <section class="placements-section" id="placements">
+        <div class="placements-summary-grid">
+            <div class="reveal reveal-left">
+                <span class="section-tagline">Placement Records</span>
+                <h2 class="section-title">Reaching Career Heights</h2>
+                <p>We don't just train coders—we build careers. Our specialized mock interview sessions, resume-building sprints, and soft-skills bootcamps prepare students for immediate developer roles.</p>
+                
+                <div class="placement-stats-row">
+                    <div class="stat-box">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Hiring Partners</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Interview Guarantee</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reveal reveal-right delay-200">
+                <div class="hero-img-wrapper" style="max-width: 480px; aspect-ratio: 4/3;">
+                    <img src="images/tapacademy_placement.jpg" alt="TAP Academy Hiring Network Plaque Grid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Slider Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="section-header-centered">
+            <span class="section-tagline">Success Stories</span>
+            <h2 class="section-title">What Our Alumni Say</h2>
+        </div>
+
+        <div class="testimonials-slider">
+            <div class="testimonials-track" id="testimonials-track">
+                <!-- Slide 1 -->
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <div class="quote-mark">“</div>
+                        <p class="testimonial-text">"Before joining TAP Academy, I had zero coding knowledge. The 3D concepts and visualizations made understanding pointers and memory mapping so simple. I secured a placement as a Java Developer at a top company!"</p>
+                        <div class="testimonial-user">
+                            <div class="testimonial-avatar">P</div>
+                            <h4 class="testimonial-name">Pawan Kumar</h4>
+                            <span class="testimonial-company">Software Engineer, TCS</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <div class="quote-mark">“</div>
+                        <p class="testimonial-text">"The structured DSA training and continuous mock interviews built up my confidence. I cleared coding screenings at multiple product companies. Truly the best training experience I've had!"</p>
+                        <div class="testimonial-user">
+                            <div class="testimonial-avatar">A</div>
+                            <h4 class="testimonial-name">Aishwarya R</h4>
+                            <span class="testimonial-company">System Developer, Cognizant</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Dots indicators -->
+            <div class="slider-controls" id="slider-dots">
+                <!-- Programmatically rendered in app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers / Mentors Grid -->
+    <section class="trainers-section" id="trainers">
+        <div class="section-header-centered">
+            <span class="section-tagline">Mentor Squad</span>
+            <h2 class="section-title">Learn from the Experts</h2>
+            <p class="section-desc">Get guided by industry leaders who have built scalable software frameworks at global tech firms.</p>
+        </div>
+
+        <div class="trainers-grid">
+            <!-- Trainer 1 -->
+            <div class="trainer-card reveal reveal-up">
+                <div class="trainer-avatar">R</div>
+                <h3 class="trainer-name">Rohit Kumar</h3>
+                <span class="trainer-role">Founder & Chief Mentor</span>
+                <p class="trainer-bio">Ex-Software Development Engineer with a passion for rendering spatial coding visualization models.</p>
+            </div>
+            <!-- Trainer 2 -->
+            <div class="trainer-card reveal reveal-up delay-100">
+                <div class="trainer-avatar">M</div>
+                <h3 class="trainer-name">Meera Sen</h3>
+                <span class="trainer-role">Head of Java Stack</span>
+                <p class="trainer-bio">10+ Years of experience mentoring 5000+ developers in Java Enterprise frameworks.</p>
+            </div>
+            <!-- Trainer 3 -->
+            <div class="trainer-card reveal reveal-up delay-200">
+                <div class="trainer-avatar">D</div>
+                <h3 class="trainer-name">Devon Croft</h3>
+                <span class="trainer-role">Director of Placements</span>
+                <p class="trainer-bio">Connecting qualified engineers with local and global corporate tech recruiters.</p>
+            </div>
+            <!-- Trainer 4 -->
+            <div class="trainer-card reveal reveal-up delay-300">
+                <div class="trainer-avatar">S</div>
+                <h3 class="trainer-name">Sanjay Nair</h3>
+                <span class="trainer-role">DSA Lead Mentor</span>
+                <p class="trainer-bio">Algorithm enthusiast helping students resolve complex Big-O analysis patterns.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Pre-book demo CTA -->
+    <section class="newsletter-section" style="padding: 60px 8%;">
+        <div class="newsletter-box reveal reveal-scale" style="background: linear-gradient(135deg, rgba(16, 19, 29, 0.7), rgba(4,5,7,0.95)); border-color: var(--primary); max-width:750px; margin:0 auto; padding: 50px 30px; text-align:center; border: 1px solid var(--border-color); border-radius: var(--border-radius-lg);">
+            <span style="color: var(--primary); font-weight: 700; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.2em;">Start Your Journey</span>
+            <h2 style="font-size: 2.3rem; margin-top: 10px; margin-bottom: 12px;">Get a Free Visual Coding Trial Class</h2>
+            <p style="margin-bottom: 30px; color: var(--text-secondary); max-width:600px; margin-left:auto; margin-right:auto;">Experience the 3D augmented training model yourself. Attend a live interactive coding class with our lead trainers.</p>
+            <form onsubmit="event.preventDefault(); window.showToast('Demo seat reserved!', 'success'); this.reset();" style="display:flex; gap:10px; max-width:500px; margin:0 auto;">
+                <input type="email" placeholder="Enter your email address" required style="flex-grow:1; background:rgba(5, 6, 8, 0.6); border:1px solid var(--border-color); padding:12px 16px; border-radius:var(--border-radius-sm); color:var(--text-primary);">
+                <button type="submit" class="btn-primary" style="padding:12px 24px;">Reserve Slot</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo" style="margin-bottom: 20px;">
+                    <img src="images/tapacademy_logo.jpg" alt="TAP Academy Logo" style="height: 38px; width: 38px;">
+                    <span class="logo-text" style="font-size: 1.25rem;">TAP Academy</span>
+                </a>
+                <p>Empowering engineering graduates with visual training models and job interview guarantees.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn">𝕏</a>
+                    <a href="#" class="social-btn">📸</a>
+                    <a href="#" class="social-btn">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Nav</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Portal</a></li>
+                    <li><a href="courses.html">Our Courses</a></li>
+                    <li><a href="contact.html">Support Desk</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Our Tracks</h3>
+                <ul class="footer-links">
+                    <li><a href="courses.html">Full Stack Java</a></li>
+                    <li><a href="courses.html">Full Stack Python</a></li>
+                    <li><a href="courses.html">DSA foundations</a></li>
+                    <li><a href="courses.html">Corporate Training</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Reach Academy</h3>
+                <ul class="footer-links">
+                    <li>📍 101 Innovation St, IT Corridor</li>
+                    <li>📞 +91 80 4918 2011</li>
+                    <li>✉️ info@tapacademy.com</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 TAP Academy Clone. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Training</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/animation.js"></script>
+</body>
+</html>
